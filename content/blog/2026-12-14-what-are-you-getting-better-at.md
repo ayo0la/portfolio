@@ -10,8 +10,6 @@ You know how it goes. You work, and you work, and you work, and the mirror says 
 
 I have been on the precipice of breakthrough for a while now, and I feel it imminently coming. So this post is about the days nobody sees.
 
-I am speaking to you, by the way. Not to a crowd. To you, the one person reading this.
-
 ## You are always in training
 
 I am a firm believer, and a great believer, that you are getting better at something at every moment of your life. From this training there is no day off.
