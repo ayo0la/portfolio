@@ -1,5 +1,12 @@
 [
   {
+    "slug": "what-are-you-getting-better-at",
+    "title": "What Are You Getting Better At?",
+    "date": "2026-12-14",
+    "dateDisplay": "December 14, 2026",
+    "tldr": "Nothing is overnight. You are getting better at something every hour you are awake, whether you chose it or not, and the breakthrough only comes to the one who was prepared for it. So what are you actually training?"
+  },
+  {
     "slug": "at-26-the-finish-line-looked-close",
     "title": "At 26, the Finish Line Looked Close",
     "date": "2026-09-20",
@@ -12,12 +19,5 @@
     "date": "2026-09-05",
     "dateDisplay": "September 5, 2026",
     "tldr": "One evening I hunted a single pair of boots across eBay, Instagram, Depop, Facebook Marketplace and half a dozen boutique stores, knocking on every door but the right one. The anger that followed built the thing MDFLD should have started with almost two years ago, and it now indexes about thirty one thousand listings from our little server."
-  },
-  {
-    "slug": "large-visual-models",
-    "title": "Large Visual Models Don't Exist Yet. I Want to Build Them.",
-    "date": "2026-08-23",
-    "dateDisplay": "August 23, 2026",
-    "tldr": "What you could not do six months ago, you can do now. The world is using AI as a search box while it quietly became a build tool, and the thing I intend to build with it is the LLM equivalent for the visual world."
   }
 ]
