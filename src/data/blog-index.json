@@ -1,5 +1,12 @@
 [
   {
+    "slug": "zero-out-of-forty",
+    "title": "Zero Out of Forty",
+    "date": "2026-12-27",
+    "dateDisplay": "December 27, 2026",
+    "tldr": "I put forty football boot questions to five AI assistants, the very questions MDFLD was built to answer. Two hundred answers came back and MDFLD was named in two of them. Here is the test, the reason for the score, and what happens before the rerun in January."
+  },
+  {
     "slug": "what-are-you-getting-better-at",
     "title": "What Are You Getting Better At?",
     "date": "2026-12-14",
@@ -12,12 +19,5 @@
     "date": "2026-09-20",
     "dateDisplay": "September 20, 2026",
     "tldr": "A friend I have had since I was twelve told me he is seriously ill. He is 26. In the same week I met a newborn at his start line, MDFLD posted for the first time in three months, and I renewed my outlook on time."
-  },
-  {
-    "slug": "the-search-that-should-have-been-the-start",
-    "title": "The Search That Should Have Been the Start",
-    "date": "2026-09-05",
-    "dateDisplay": "September 5, 2026",
-    "tldr": "One evening I hunted a single pair of boots across eBay, Instagram, Depop, Facebook Marketplace and half a dozen boutique stores, knocking on every door but the right one. The anger that followed built the thing MDFLD should have started with almost two years ago, and it now indexes about thirty one thousand listings from our little server."
   }
 ]
